@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEADLANE · Sound Library</title>
+<style>
+  @font-face { font-family:"Relay Plate"; src:url('./RelayPlate.woff') format('woff'); font-display:swap }
+  @font-face { font-family:"Relay Plate Display"; src:url('./RelayPlateDisplay.woff') format('woff'); font-display:swap }
+  :root { color-scheme:dark; font:100%/1.5 "Relay Plate",system-ui,"Malgun Gothic",sans-serif; background:#10171c; color:#f6edda }
+  * { box-sizing:border-box }
+  body { max-width:64rem; margin:auto; padding:clamp(1rem,4vw,3rem) }
+  header { border-top:4px solid #ff9452; padding-top:1.2rem }
+  h1 { font:2rem/1.5 "Relay Plate Display","Relay Plate",sans-serif; margin:0 0 1.4rem }
+  h1 small { display:block; font-size:1rem; color:#80dfc3; letter-spacing:.08em }
+  main { display:grid; gap:.85rem }
+  .filters { display:flex; flex-wrap:wrap; gap:1rem }
+  label { display:grid; gap:.35rem; font-size:.9rem; color:#bdc9c4 }
+  .search { flex:2 1 16rem }
+  .pack { flex:1 1 12rem }
+  input,select,button { font:inherit; color:#f6edda; background:#1b272d; border:1px solid #50636a; border-radius:.25rem; padding:.55rem .7rem }
+  input:focus-visible,select:focus-visible,button:focus-visible { outline:2px solid #80dfc3; outline-offset:2px }
+  select[size] { width:100%; min-height:13rem; height:clamp(13rem,35vh,24rem); padding:.3rem; font-size:1rem }
+  option { padding:.27rem .4rem }
+  nav { display:flex; align-items:center; gap:.5rem }
+  output { margin-right:auto; color:#bdc9c4 }
+  button { cursor:pointer }
+  button:disabled { opacity:.45; cursor:default }
+  .preview { padding:1rem; background:#1b272d; border-left:3px solid #80dfc3 }
+  .preview p { overflow-wrap:anywhere; margin:0 0 .75rem }
+  .transport { display:flex; align-items:center; flex-wrap:wrap; gap:.8rem }
+  .transport label { min-width:5rem }
+  .transport .seek { flex:1 }
+  .transport input { width:100%; padding:0 }
+  footer { margin-top:1.2rem; color:#bdc9c4; font-size:.9rem }
+  #error { color:#ffad88; margin:0 }
+</style>
+<header><h1><small>DEADLANE / AFTERSHIFT</small>Sound Library</h1></header>
+<main>
+  <div class="filters">
+    <label class="search">Search tracks<input id="search" type="search" placeholder="File or folder name" autocomplete="off"></label>
+    <label class="pack">Sound pack<select id="pack"><option value="">All packs</option></select></label>
+  </div>
+  <label>Tracks<select id="list" size="10"></select></label>
+  <nav aria-label="Search result pages">
+    <output id="count" aria-live="polite"></output>
+    <button id="previous" disabled>Previous</button><button id="next" disabled>Next</button>
+  </nav>
+  <section class="preview" aria-label="Audio preview">
+    <p id="path">Select a track to preview.</p>
+    <audio id="player" preload="none"></audio>
+    <div class="transport">
+      <button id="play">Play</button>
+      <label class="seek">Position<input id="seek" type="range" min="0" max="0" step="0.01" value="0" disabled></label>
+      <span id="time">0:00 / 0:00</span>
+      <label>Volume<input id="volume" type="range" min="0" max="1" step="0.05" value="1"></label>
+      <button id="mute">Mute</button>
+    </div>
+  </section>
+  <p id="error" role="alert"></p>
+</main>
+<footer>
+  <details><summary>Sound library credits</summary>
+    <p>The Full edition includes the supplied CelerisLab, SUNO SLOP and Universal Sound FX collections. The library preserves their original pack and file names.</p>
+    <p>DEADLANE's gameplay audio is a separate original score of five pieces and 43 synthesized effects. The composition and sound-bank credits are in the Unity source archive under <code>Assets/Resources/Sfx/CREDITS.md</code>.</p>
+  </details>
+</footer>
+<script src="library-index.js"></script>
+<script>
+"use strict";
+const byId = id => document.getElementById(id);
+const search = byId("search"), pack = byId("pack"), list = byId("list"), player = byId("player");
+const pageSize = 80;
+const paths = typeof SOUND_PATHS !== "undefined" && Array.isArray(SOUND_PATHS) ? SOUND_PATHS : [];
+const normalize = text => text.normalize("NFC").toLowerCase();
+const indexed = paths.map(path => ({path, pack:path.split("/",1)[0], searchable:normalize(path)}));
+let matches = [], page = 0;
+
+function selectAudio() {
+  player.pause();
+  byId("error").textContent = "";
+  if (list.selectedIndex < 0) {
+    player.removeAttribute("src");
+    byId("path").textContent = "No track selected.";
+  } else {
+    byId("path").textContent = list.value;
+    player.src = list.value.split("/").map(encodeURIComponent).join("/");
+  }
+  byId("play").disabled = list.selectedIndex < 0;
+  byId("play").textContent = "Play";
+  byId("seek").disabled = true;
+  byId("seek").value = 0;
+  byId("time").textContent = "0:00 / 0:00";
+  player.load();
+}
+function render() {
+  const start = page * pageSize;
+  const rows = matches.slice(start, start + pageSize);
+  list.replaceChildren(...rows.map(({path}) => new Option(path.slice(path.lastIndexOf("/")+1), path)));
+  if (rows.length) list.selectedIndex = 0;
+  const format = n => n.toLocaleString("en-US");
+  byId("count").textContent = rows.length ?
+    format(start+1) + "–" + format(start+rows.length) + " of " + format(matches.length) : "No results";
+  byId("previous").disabled = page === 0;
+  byId("next").disabled = start + rows.length >= matches.length;
+  selectAudio();
+}
+function filter() {
+  const words = normalize(search.value).trim().split(/\s+/).filter(Boolean);
+  matches = indexed.filter(row => (!pack.value || row.pack === pack.value) && words.every(word => row.searchable.includes(word)));
+  page = 0;
+  render();
+}
+function playSelected() {
+  if (list.selectedIndex >= 0) player.play().catch(error => {
+    if (error.name !== "AbortError") byId("error").textContent = "Playback failed. Check the selected file path.";
+  });
+}
+for (const name of new Set(indexed.map(row => row.pack))) pack.add(new Option(name, name));
+byId("previous").onclick = () => { page--; render(); };
+byId("next").onclick = () => { page++; render(); };
+search.oninput = filter;
+pack.onchange = filter;
+list.onchange = selectAudio;
+list.ondblclick = playSelected;
+list.onkeydown = event => { if (event.key === "Enter") { event.preventDefault(); playSelected(); } };
+player.onerror = () => {
+  if (player.hasAttribute("src")) byId("error").textContent = "Could not open this track. Extract the file at the path shown above.";
+};
+const clock = seconds => Math.floor(seconds/60) + ":" + String(Math.floor(seconds%60)).padStart(2,"0");
+function updateTime(){
+  const duration = Number.isFinite(player.duration) ? player.duration : 0;
+  byId("seek").max = duration;
+  byId("seek").value = player.currentTime;
+  byId("seek").disabled = !duration;
+  byId("time").textContent = clock(player.currentTime) + " / " + clock(duration);
+}
+player.onloadedmetadata = player.ontimeupdate = updateTime;
+player.onplay = () => { byId("play").textContent = "Pause"; };
+player.onpause = player.onended = () => { byId("play").textContent = "Play"; };
+byId("play").onclick = () => { if(player.paused) playSelected(); else player.pause(); };
+byId("seek").oninput = event => { player.currentTime = Number(event.target.value); };
+byId("volume").oninput = event => { player.volume = Number(event.target.value); };
+byId("mute").onclick = () => { player.muted = !player.muted; byId("mute").textContent = player.muted ? "Unmute" : "Mute"; };
+filter();
+if (!paths.length) byId("error").textContent = "Could not load the track list. Keep library-index.js next to this page.";
+</script>
+</html>

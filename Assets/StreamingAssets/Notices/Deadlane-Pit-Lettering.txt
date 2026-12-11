@@ -1,0 +1,6 @@
+DEADLANE Aftershift | Relay Plate and Relay Plate Display
+
+The hand-fitted small cut, display cut, figures, punctuation, directional
+symbols, title lockup and instrument engravings were drawn for this game.
+The Unity source package includes both editable cuts in SourceArt/PitType.py
+and their printable specimen in SourceArt/RelayPlate-Proof.pdf.
