@@ -1,0 +1,43 @@
+Deadlane Aftershift 0.8.2 | Windows x64, Direct3D 11
+Retail files verified against build output with SHA-256. Packaged executable launched muted.
+All visual tests and release checks ran silently. Playlist playback position was measured on real muted sources at zero master volume.
+3 vehicles: 5 sampled positions each, moving / rotating, original point sampler compared to filtered vehicle material on the current mesh. Actual sedan roof paint also sampled in game.
+Centered upgrade/relic selection: each of 75/85/100/125% at 960x720 and 1280x720. Default 85%, saved size retained; mouse/keyboard, unique offers, 6 Scrap debit and station collapse tested.
+Driving, combat, extraction, grounded crest/air boost, replay determinism: two matching seed-917 courses.
+Independent review: all three vehicles keep their livery; both modal dialogs readable at 4:3 and widescreen.
+
+AFTERSHIFT MUTED SCORE Upgrade: 12970->32768 samples, same deck after selection
+AFTERSHIFT MUTED SCORE Draw: 32768->51882 samples, same deck after selection
+AFTERSHIFT CHECKS PASSED
+AFTERSHIFT DISTRICTS bounds=620x620m stations=49/stage outer-quadrants=8 garage-changed-pixels=0
+AFTERSHIFT VEHICLE PAINT source-warm=9837 source-cool=19485 orange-roof=120/360 blue-enamel=185/360
+AFTERSHIFT VEHICLE FILTER Sedan interior=11080 samples=8817 referenceMAE=7.17->6.21 temporalMAE=4.67->2.71
+AFTERSHIFT VEHICLE FILTER Bike interior=2048 samples=1613 referenceMAE=9.15->8.36 temporalMAE=7.63->6.59
+AFTERSHIFT VEHICLE FILTER Van interior=18642 samples=14839 referenceMAE=7.79->6.97 temporalMAE=8.12->6.34
+AFTERSHIFT CORNER Sedan road=4.33 drift=31.05 recovered=0.51
+AFTERSHIFT CORNER Bike road=4.34 drift=31.03 recovered=0.44
+AFTERSHIFT CORNER Van road=4.15 drift=31.09 recovered=0.63
+AFTERSHIFT COAST entry=52.7 after2s=45.7
+AFTERSHIFT BOOST FOV coast=63.0 boost=78.8 handbrake tracks=14
+AFTERSHIFT ROAD shallow 150m grounded exit=114.0km/h boost=1.31s
+AFTERSHIFT AIR BOOST speed=60.1->69.5 fuel=17.44 FOV=81.1
+AFTERSHIFT TERRAIN CREST peak=1.44m low-speed grounded
+AFTERSHIFT HANDLING sedan=29.8 bike=34.5 van=23.8 slip=23.0 airYaw=19.2
+AFTERSHIFT JUMP desert peak=6.52 speed=45.6 airStep=1.35deg/10ms flatRubberGap=0.000m
+AFTERSHIFT WALL desert mesh=310.94 vehicle=310.00
+AFTERSHIFT JUMP city peak=6.09 speed=51.5 airStep=1.35deg/10ms flatRubberGap=0.000m
+AFTERSHIFT TIRE rolling Sedan gap=0.0000m
+AFTERSHIFT TIRE rolling Bike gap=0.0000m
+AFTERSHIFT TIRE rolling Van gap=0.0000m
+AFTERSHIFT TIRE incline dropY=3.72 snap=1.35deg/10ms touchGap=0.000m settledGap=0.000m
+AFTERSHIFT TIRE deck dropY=6.20 snap=0.00deg/10ms touchGap=0.000m settledGap=0.000m
+AFTERSHIFT WALL city mesh=310.94 vehicle=310.00
+AFTERSHIFT TIRE slope maxGap=0.000m
+AFTERSHIFT BRIDGE deck=6.20 underpass=0.000 x=0.15 z=36.00
+AFTERSHIFT RELICS 12 purchases, 3 distinct offers, single-use exchange and restart passed
+AFTERSHIFT STRIKE speed=109.07 target=(-66.00, 0.00, -64.00) nearest=(6.00, 0.00, -64.00) clearance=(0.00, 0.00, 0.00)
+AFTERSHIFT BREAK station at 109 km/h, clearance and restart verified
+AFTERSHIFT LOOT 3 vehicle radii, bridge layers, ranged kill, reset; 14/80 bonus Scrap
+AFTERSHIFT RUN desert=False Win time=602.7 health=85.7 upgrades=32 draws=6 peak=35 jump=True rank=21 boss=0
+AFTERSHIFT RUN desert=True Win time=600.0 health=100.0 upgrades=28 draws=6 peak=25 jump=True rank=20 boss=0
+AFTERSHIFT CHECKS PASSED

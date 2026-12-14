@@ -1,0 +1,160 @@
+[LockedCourse]
+DEADLANE SILENT START
+DEADLANE SILENT SOURCES 0
+AFTERSHIFT DISTRICTS bounds=620x620m stations=49/stage outer-quadrants=8 garage-changed-pixels=0
+AFTERSHIFT VEHICLE PAINT source-warm=9837 source-cool=19485 orange-roof=127/360 blue-enamel=182/360
+AFTERSHIFT VEHICLE FILTER Sedan interior=11080 samples=8817 referenceMAE=7.05->6.26 temporalMAE=4.45->2.68
+AFTERSHIFT VEHICLE FILTER Bike interior=2048 samples=1613 referenceMAE=9.15->8.36 temporalMAE=7.63->6.59
+AFTERSHIFT VEHICLE FILTER Van interior=18642 samples=14839 referenceMAE=7.79->6.97 temporalMAE=8.12->6.34
+AFTERSHIFT GEARS Sedan reverse=20.5 shifts=3 final=4 kmh=109.5
+AFTERSHIFT CORNER Sedan road=4.33 drift=31.05 recovered=0.51
+AFTERSHIFT GEARS Bike reverse=20.5 shifts=4 final=5 kmh=131.1
+AFTERSHIFT CORNER Bike road=4.34 drift=31.03 recovered=0.44
+AFTERSHIFT GEARS Van reverse=20.5 shifts=3 final=4 kmh=95.5
+AFTERSHIFT CORNER Van road=4.15 drift=31.09 recovered=0.63
+AFTERSHIFT COAST entry=52.7 after2s=45.7
+AFTERSHIFT BOOST FOV coast=63.0 boost=78.8 handbrake tracks=14
+AFTERSHIFT ROAD shallow 150m grounded exit=114.1km/h boost=1.32s
+AFTERSHIFT AIR BOOST speed=60.1->69.5 fuel=17.44 FOV=81.1
+AFTERSHIFT TERRAIN CREST peak=1.19m low-speed grounded
+AFTERSHIFT CAMERA zoom-out clear=16.72m cliff=3.09m
+AFTERSHIFT HANDLING sedan=29.8 bike=34.5 van=23.8 slip=23.0 airYaw=19.2
+AFTERSHIFT JUMP desert peak=6.55 speed=46.4 airStep=1.35deg/10ms flatRubberGap=0.000m
+AFTERSHIFT WALL desert mesh=310.94 vehicle=310.00
+AFTERSHIFT JUMP city peak=6.08 speed=52.2 airStep=1.35deg/10ms flatRubberGap=0.000m
+AFTERSHIFT TIRE rolling Sedan gap=0.0000m
+AFTERSHIFT TIRE rolling Bike gap=0.0000m
+AFTERSHIFT TIRE rolling Van gap=0.0000m
+AFTERSHIFT TIRE incline dropY=3.72 snap=1.35deg/10ms touchGap=0.000m settledGap=0.000m
+AFTERSHIFT TIRE deck dropY=6.20 snap=0.00deg/10ms touchGap=0.000m settledGap=0.000m
+AFTERSHIFT WALL city mesh=310.94 vehicle=310.00
+AFTERSHIFT TIRE slope maxGap=0.000m
+AFTERSHIFT BRIDGE deck=6.20 underpass=0.000 x=0.15 z=36.00
+AFTERSHIFT RELICS 12 purchases, 3 distinct offers, single-use exchange and restart passed
+AFTERSHIFT SYSTEMS airborne and cross-level exchanges, funded ground trade, capped upgrade and parked garage passed
+AFTERSHIFT STRIKE speed=109.07 target=(-66.00, 0.00, -64.00) nearest=(6.00, 0.00, -64.00) clearance=(0.00, 0.00, 0.00)
+AFTERSHIFT BREAK station at 109 km/h, clearance and restart verified
+AFTERSHIFT LOOT 3 vehicle radii, bridge layers, ranged kill, reset; 14/80 bonus Scrap
+AFTERSHIFT RUN desert=False Win time=604.2 health=81.2 upgrades=33 draws=6 peak=34 jump=True rank=21 boss=0
+AFTERSHIFT RUN desert=True Win time=600.1 health=100.0 upgrades=29 draws=6 peak=29 jump=True rank=21 boss=0
+AFTERSHIFT CHECKS PASSED
+
+[LockedRepeat]
+DEADLANE SILENT START
+DEADLANE SILENT SOURCES 0
+AFTERSHIFT DISTRICTS bounds=620x620m stations=49/stage outer-quadrants=8 garage-changed-pixels=0
+AFTERSHIFT VEHICLE PAINT source-warm=9837 source-cool=19485 orange-roof=127/360 blue-enamel=182/360
+AFTERSHIFT VEHICLE FILTER Sedan interior=11080 samples=8817 referenceMAE=7.05->6.26 temporalMAE=4.45->2.68
+AFTERSHIFT VEHICLE FILTER Bike interior=2048 samples=1613 referenceMAE=9.15->8.36 temporalMAE=7.63->6.59
+AFTERSHIFT VEHICLE FILTER Van interior=18642 samples=14839 referenceMAE=7.79->6.97 temporalMAE=8.12->6.34
+AFTERSHIFT GEARS Sedan reverse=20.5 shifts=3 final=4 kmh=109.5
+AFTERSHIFT CORNER Sedan road=4.33 drift=31.05 recovered=0.51
+AFTERSHIFT GEARS Bike reverse=20.5 shifts=4 final=5 kmh=131.1
+AFTERSHIFT CORNER Bike road=4.34 drift=31.03 recovered=0.44
+AFTERSHIFT GEARS Van reverse=20.5 shifts=3 final=4 kmh=95.5
+AFTERSHIFT CORNER Van road=4.15 drift=31.09 recovered=0.63
+AFTERSHIFT COAST entry=52.7 after2s=45.7
+AFTERSHIFT BOOST FOV coast=63.0 boost=78.8 handbrake tracks=14
+AFTERSHIFT ROAD shallow 150m grounded exit=114.1km/h boost=1.32s
+AFTERSHIFT AIR BOOST speed=60.1->69.5 fuel=17.44 FOV=81.1
+AFTERSHIFT TERRAIN CREST peak=1.19m low-speed grounded
+AFTERSHIFT CAMERA zoom-out clear=16.72m cliff=3.09m
+AFTERSHIFT HANDLING sedan=29.8 bike=34.5 van=23.8 slip=23.0 airYaw=19.2
+AFTERSHIFT JUMP desert peak=6.55 speed=46.4 airStep=1.35deg/10ms flatRubberGap=0.000m
+AFTERSHIFT WALL desert mesh=310.94 vehicle=310.00
+AFTERSHIFT JUMP city peak=6.08 speed=52.2 airStep=1.35deg/10ms flatRubberGap=0.000m
+AFTERSHIFT TIRE rolling Sedan gap=0.0000m
+AFTERSHIFT TIRE rolling Bike gap=0.0000m
+AFTERSHIFT TIRE rolling Van gap=0.0000m
+AFTERSHIFT TIRE incline dropY=3.72 snap=1.35deg/10ms touchGap=0.000m settledGap=0.000m
+AFTERSHIFT TIRE deck dropY=6.20 snap=0.00deg/10ms touchGap=0.000m settledGap=0.000m
+AFTERSHIFT WALL city mesh=310.94 vehicle=310.00
+AFTERSHIFT TIRE slope maxGap=0.000m
+AFTERSHIFT BRIDGE deck=6.20 underpass=0.000 x=0.15 z=36.00
+AFTERSHIFT RELICS 12 purchases, 3 distinct offers, single-use exchange and restart passed
+AFTERSHIFT SYSTEMS airborne and cross-level exchanges, funded ground trade, capped upgrade and parked garage passed
+AFTERSHIFT STRIKE speed=109.07 target=(-66.00, 0.00, -64.00) nearest=(6.00, 0.00, -64.00) clearance=(0.00, 0.00, 0.00)
+AFTERSHIFT BREAK station at 109 km/h, clearance and restart verified
+AFTERSHIFT LOOT 3 vehicle radii, bridge layers, ranged kill, reset; 14/80 bonus Scrap
+AFTERSHIFT RUN desert=False Win time=604.2 health=81.2 upgrades=33 draws=6 peak=34 jump=True rank=21 boss=0
+AFTERSHIFT RUN desert=True Win time=600.1 health=100.0 upgrades=29 draws=6 peak=29 jump=True rank=21 boss=0
+AFTERSHIFT CHECKS PASSED
+
+[AuditSedan]
+DEADLANE SILENT START
+DEADLANE SILENT SOURCES 0
+AFTERSHIFT AUDIT RIG Sedan Port seed=917
+AFTERSHIFT FRAME TIME Sedan Port median=16.7ms p95=16.7ms n=120
+AFTERSHIFT RUN desert=False Win time=604.2 health=81.2 upgrades=33 draws=6 peak=34 jump=True rank=21 boss=0
+AFTERSHIFT AUDIT RIG Sedan Badlands seed=917
+AFTERSHIFT FRAME TIME Sedan Badlands median=16.7ms p95=16.7ms n=120
+AFTERSHIFT RUN desert=True Win time=600.1 health=100.0 upgrades=29 draws=6 peak=29 jump=True rank=21 boss=0
+AFTERSHIFT CHECKS PASSED
+
+[AuditBike]
+DEADLANE SILENT START
+DEADLANE SILENT SOURCES 0
+AFTERSHIFT AUDIT RIG Bike Port seed=918
+AFTERSHIFT FRAME TIME Bike Port median=16.7ms p95=16.7ms n=120
+AFTERSHIFT RUN desert=False Win time=614.8 health=58.6 upgrades=29 draws=6 peak=38 jump=True rank=15 boss=0
+AFTERSHIFT AUDIT RIG Bike Badlands seed=918
+AFTERSHIFT FRAME TIME Bike Badlands median=16.7ms p95=16.7ms n=120
+AFTERSHIFT RUN desert=True Win time=600.0 health=72.0 upgrades=23 draws=6 peak=27 jump=True rank=17 boss=0
+AFTERSHIFT CHECKS PASSED
+
+[AuditVan]
+DEADLANE SILENT START
+DEADLANE SILENT SOURCES 0
+AFTERSHIFT AUDIT RIG Van Port seed=919
+AFTERSHIFT FRAME TIME Van Port median=16.7ms p95=16.7ms n=120
+AFTERSHIFT RUN desert=False Win time=600.0 health=127.5 upgrades=33 draws=6 peak=42 jump=True rank=24 boss=0
+AFTERSHIFT AUDIT RIG Van Badlands seed=919
+AFTERSHIFT FRAME TIME Van Badlands median=16.7ms p95=16.7ms n=120
+AFTERSHIFT RUN desert=True Win time=600.0 health=155.0 upgrades=29 draws=6 peak=25 jump=True rank=21 boss=0
+AFTERSHIFT CHECKS PASSED
+
+[LockedWide]
+DEADLANE SILENT START
+DEADLANE SILENT SOURCES 0
+DEADLANE GARAGE PREVIEW PASS vehicle/area preview cancels and explicit selections persist.
+DEADLANE PIT MENU INPUT PASS key move/confirm and repeated hover/click each emitted 1 nav + 1 confirm.
+DEADLANE CENTERED CARDS 1280x720 bounds=207,219,1071,504 worldVisible=75 %
+DEADLANE CENTERED CARDS 1280x720 bounds=258,234,1020,486 worldVisible=81 %
+DEADLANE CENTERED CARDS 1280x720 bounds=132,192,1149,528 worldVisible=66 %
+DEADLANE CENTERED CARDS 1280x720 bounds=12,150,1263,573 worldVisible=48 %
+DEADLANE GUI SCALE PASS 75/85/100/125=3339/4332/6037/9385
+DEADLANE CENTERED CARDS 1280x720 bounds=207,219,1071,504 worldVisible=76 %
+DEADLANE CENTERED CARDS 1280x720 bounds=258,234,1020,486 worldVisible=81 %
+DEADLANE CENTERED CARDS 1280x720 bounds=132,192,1149,528 worldVisible=66 %
+DEADLANE CENTERED CARDS 1280x720 bounds=12,150,1263,573 worldVisible=47 %
+DEADLANE GARAGE LIFECYCLE PASS result and pause restart, focus pause, settings resume and clean garage return.
+DEADLANE PIT UI CAPTURED
+
+[LockedClassic]
+DEADLANE SILENT START
+DEADLANE SILENT SOURCES 0
+DEADLANE GARAGE PREVIEW PASS vehicle/area preview cancels and explicit selections persist.
+DEADLANE PIT MENU INPUT PASS key move/confirm and repeated hover/click each emitted 1 nav + 1 confirm.
+DEADLANE CENTERED CARDS 960x720 bounds=48,219,912,504 worldVisible=67 %
+DEADLANE CENTERED CARDS 960x720 bounds=99,234,858,486 worldVisible=74 %
+DEADLANE CENTERED CARDS 960x720 bounds=9,192,945,528 worldVisible=58 %
+DEADLANE CENTERED CARDS 960x720 bounds=12,150,948,573 worldVisible=49 %
+DEADLANE GUI SCALE PASS 75/85/100/125=3354/4333/6037/9414
+DEADLANE CENTERED CARDS 960x720 bounds=48,219,912,504 worldVisible=68 %
+DEADLANE CENTERED CARDS 960x720 bounds=99,234,858,486 worldVisible=74 %
+DEADLANE CENTERED CARDS 960x720 bounds=9,192,945,528 worldVisible=59 %
+DEADLANE CENTERED CARDS 960x720 bounds=12,120,948,597 worldVisible=41 %
+DEADLANE GARAGE LIFECYCLE PASS result and pause restart, focus pause, settings resume and clean garage return.
+DEADLANE PIT UI CAPTURED
+
+[LockedPlayback]
+DEADLANE SCORE PROBE MASTER MUTED
+AFTERSHIFT MUTED SCORE Upgrade: 13653->32768 samples, same deck after selection
+AFTERSHIFT MUTED SCORE Draw: 32768->52565 samples, same deck after selection
+AFTERSHIFT AUDIO playlist recovered from a missed transition; finale, garage and Port restart passed at zero master volume
+AFTERSHIFT PCM muted capture: paused gun 0.0000, menu 0.206, active gun 0.347
+AFTERSHIFT CHECKS PASSED
+
+[Retail]
+DEADLANE SILENT START
+

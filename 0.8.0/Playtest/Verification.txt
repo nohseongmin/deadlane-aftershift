@@ -1,0 +1,42 @@
+Deadlane Aftershift 0.8.0 | Windows x64
+
+Retail folder matches Unity output (all 145 files, SHA-256). Packaged executable launched with audio disabled.
+Full courses: two runs, seed 917. All reported simulation metrics match. Both routes defeated the boss and extracted.
+Capture sizes: 1280x720 and 960x720. Silent test player reported zero audio sources. Keyboard and mouse each dispatch one navigation and one confirmation event.
+Drivers also tested in the silent interactive build.
+
+AFTERSHIFT DISTRICTS bounds=620x620m stations=49/stage outer-quadrants=8 garage-changed-pixels=0
+AFTERSHIFT CORNER Sedan road=4.33 drift=31.05 recovered=0.51
+AFTERSHIFT CORNER Bike road=4.34 drift=31.03 recovered=0.44
+AFTERSHIFT CORNER Van road=4.15 drift=31.09 recovered=0.63
+AFTERSHIFT COAST entry=52.7 after2s=45.7
+AFTERSHIFT BOOST FOV coast=63.0 boost=78.8 handbrake tracks=14
+AFTERSHIFT TERRAIN CREST peak=1.60m low-speed grounded
+AFTERSHIFT HANDLING sedan=29.8 bike=34.5 van=23.8 slip=23.0 airYaw=19.2
+AFTERSHIFT JUMP desert peak=7.20 speed=55.1 airStep=1.35deg/10ms flatRubberGap=0.000m
+AFTERSHIFT WALL desert mesh=310.94 vehicle=310.00
+AFTERSHIFT JUMP city peak=6.62 speed=58.1 airStep=1.35deg/10ms flatRubberGap=0.000m
+AFTERSHIFT TIRE rolling Sedan gap=0.0000m
+AFTERSHIFT TIRE rolling Bike gap=0.0000m
+AFTERSHIFT TIRE rolling Van gap=0.0000m
+AFTERSHIFT TIRE incline dropY=3.72 snap=1.35deg/10ms touchGap=0.000m settledGap=0.000m
+AFTERSHIFT TIRE deck dropY=6.20 snap=0.00deg/10ms touchGap=0.000m settledGap=0.000m
+AFTERSHIFT WALL city mesh=310.94 vehicle=310.00
+AFTERSHIFT TIRE slope maxGap=0.000m
+AFTERSHIFT BRIDGE deck=6.20 underpass=0.000 x=0.15 z=36.00
+AFTERSHIFT RELICS 12 pulls, 4 unique
+AFTERSHIFT STRIKE speed=109.07 target=(-66.00, 0.00, -64.00) nearest=(6.00, 0.00, -64.00) clearance=(0.00, 0.00, 0.00)
+AFTERSHIFT BREAK station at 109 km/h, clearance and restart verified
+AFTERSHIFT LOOT 3 vehicle radii, bridge layers, ranged kill, reset; 14/80 bonus Scrap
+AFTERSHIFT RUN desert=False Win time=608.0 kills=1682 health=91.4 upgrades=32 draws=6 peak=31 jump=True rank=21 boss=0
+AFTERSHIFT RUN desert=True Win time=600.6 kills=940 health=100.0 upgrades=19 draws=6 peak=55 jump=True rank=14 boss=0
+AFTERSHIFT CHECKS PASSED
+
+MANUAL DRIVE 0 Drive pos=(0.00, 0.00, 0.00) gear=0 kmh=0.0 ground=True air=0.00 kills=0
+MANUAL DRIVE 200 Drive pos=(0.00, 0.00, 7.66) gear=1 kmh=29.7 ground=True air=0.00 kills=0
+MANUAL DRIVE 266 Upgrade pos=(0.00, 0.00, 13.80) gear=2 kmh=39.0 ground=True air=0.00 kills=5
+MANUAL DRIVE 266 Upgrade pos=(0.00, 0.00, 13.80) gear=2 kmh=39.0 ground=True air=0.00 kills=5
+MANUAL DRIVE 266 Upgrade pos=(0.00, 0.00, 13.80) gear=2 kmh=39.0 ground=True air=0.00 kills=5
+MANUAL DRIVE 266 Drive pos=(0.00, 0.00, 13.80) gear=2 kmh=39.0 ground=True air=0.00 kills=5
+MANUAL DRIVE 326 Drive pos=(1.28, 0.48, 20.58) gear=2 kmh=44.7 ground=True air=0.00 kills=9
+MANUAL DRIVE 406 Drive pos=(9.87, 0.75, 26.02) gear=2 kmh=48.5 ground=True air=0.00 kills=10

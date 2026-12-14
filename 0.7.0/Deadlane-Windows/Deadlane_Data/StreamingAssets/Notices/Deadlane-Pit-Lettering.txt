@@ -1,0 +1,5 @@
+DEADLANE Aftershift — Pit lettering and dashboard art
+
+The Hangul jamo, Latin alphabet, numerals and instrument artwork were drawn for this game.
+The editable bitmap patterns and generator are included in the Unity source package at
+SourceArt/PitType.py. Rendering uses a generated pixel atlas.

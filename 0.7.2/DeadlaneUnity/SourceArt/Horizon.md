@@ -1,0 +1,5 @@
+# Badlands and Port skies
+
+The two stages share a panorama, with a separate lighting tint for the Port. Horizon.png is the original ImageGen artwork. The in-game cloud band uses a mirrored layout so the edges meet when it wraps.
+
+A panoramic game sky texture for an original desert arcade driving game. Wide landscape 3:1 aspect, seamless at the left and right edge. Mostly open sky with layers of delicate arid cloud streaks and distant atmospheric haze. Palette: pale apricot horizon in the bottom 25%, warm salmon clouds, pale turquoise and dusty blue in the top 50%. Clouds form broad horizontal pixel clusters hand-painted with a low-resolution 1990s palette, minimal dithering, quiet elegant composition. A tiny distant row of soft flat-topped mesas low on the bottom 5% only. Completely unobstructed sky, no sun disk, no ground, no road, no cars, no characters, no text, no UI, no borders. Meant for UV wrapping around a full 360-degree sky at the horizon, without visible seam; calm, cinematic, daylight.

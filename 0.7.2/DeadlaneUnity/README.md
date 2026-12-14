@@ -1,0 +1,57 @@
+# DEADLANE AFTERSHIFT · 0.7.2
+
+A low-poly vehicle survival game for Windows x64. In the desert, drive between cacti and sandstone outcrops and use ramps to clear the dunes. In the city, switch between street level and elevated roads. The Crusher arrives at 9:00. Defeat it and survive until 10:00 to open the extraction gate. If you are already in the zone, you escape immediately. Otherwise, you have 30 seconds to reach it.
+
+## Play
+
+Extract `DEADLANE-Demo.zip` or `DEADLANE-Full.zip` and open `Deadlane.exe`. Keep the executable, `Deadlane_Data` and the DLLs together. In the unpacked release, open `Deadlane-Windows/Deadlane.exe`. To start without music or effects, use `Play-Silent.cmd`. Both archives contain the same game.
+
+The Full edition also includes an offline sound library. Open `AudioLibrary/index.html` to search and preview 10,606 WAV files and 42 MP3 files. Pack names and filenames retain their original spelling. The editable project is in `DEADLANE-Unity.zip`.
+
+## Controls
+
+| Input | Action |
+| --- | --- |
+| Garage ↑ / ↓, Enter, Esc | Move through the menu, select an item or go back. Click an item to select it. Press Enter on the first screen to start driving. |
+| Garage 1 / 2 | Select Badlands or Port. In the stage menu, ← / → also changes the stage. |
+| Vehicle menu | Use ← / → or click to choose the Sedan (100 Hull, 112 km/h), Motorbike (72 Hull, 134 km/h) or Van (155 Hull, 98 km/h). Speeds are for the stock engine. |
+| W / S | Accelerate or brake. Keep holding S after stopping to reverse. The transmission shifts automatically. |
+| A / D | Steer left or right. In the air, rotate the vehicle for landing. |
+| Shift | Hold for nitro boost. |
+| Space | Apply the handbrake. Sliding through a turn restores nitro. Carry speed over a ramp to launch. |
+| Mouse / Q and R | Look around while driving. Q and R rotate the view horizontally. |
+| Mouse wheel / middle click | Zoom or return to the chase camera. |
+| F | Spend 6 Scrap at a nearby exchange machine to draw a relic. |
+| 1 / 2 / 3 | Choose Autocannon, Reinforced Bumper or Engine Tune at level-up. You can also use ↑ / ↓ and Enter, or click an upgrade. |
+| Esc | Pause or resume. |
+| R / T while paused | Restart the current stage or return to the garage. |
+| Enter | Close the relic screen or start a new run from the result screen. |
+
+## Your first run
+
+Ram infected at about 31 km/h or faster to earn XP and Scrap. Four kills unlock your first upgrade. Follow the objective arrow and distance on the HUD. When the Crusher signals a discharge, drive clear of its ring. Relics can stack. The number beside a relic icon shows how many you own.
+
+Cacti, rocks, exchange machines, buildings, bridges, ramps and city barriers can break. Impact damage depends on your vehicle and the speed at which you hit the surface. A broken structure leaves a gap and returns on the next run. Break through the outer city barrier to take the bypass and re-enter on the opposite side. The desert ground and outer cliffs stay solid. Watch the vehicle shadow to judge your landing. The camera shortens its distance near solid scenery.
+
+## Open and build the Unity project
+
+1. Extract the source archive and add its `DeadlaneUnity` folder to Unity Hub. Use Unity **6000.3.28f1** and Windows Standalone x86_64. [Editor version](ProjectSettings/ProjectVersion.txt)
+2. Open `Assets/Scenes/Aftershift.unity` and press Play to enter the garage.
+3. Choose **Deadlane → Build Windows player**. The default output is `Deadlane-07-Windows` beside the project. Set `DEADLANE_PLAYER_DIR` before starting Unity to use another directory. [Build script](Assets/Editor/ReleaseBuild.cs)
+
+## Art, audio and source
+
+The garage displays the rotating vehicle model. Vehicles, wheels, infected limbs and roadside objects use 3D meshes. The world renders to a low-resolution framebuffer with 5-bit color channels. At 1280 × 720, the 426 × 240 image is shown at three times its native scale. The interface and speedometer use the game's bitmap lettering.
+
+| Area | Source |
+| --- | --- |
+| Driving, transmission, drift and air steering | [DriveMotor.cs](Assets/Scripts/DriveMotor.cs) |
+| Roads, buildings, bridges and collisions | [DistrictGeometry.cs](Assets/Scripts/DistrictGeometry.cs) |
+| Chase camera, vehicle pose and stage dressing | [Yard.cs](Assets/Scripts/Yard.cs) |
+| Combat, rounds, upgrades and relics | [DeadlaneRun.cs](Assets/Scripts/DeadlaneRun.cs), [RunBuild.cs](Assets/Scripts/RunBuild.cs) |
+| HUD, menus and bitmap lettering | [DashUI.cs](Assets/Scripts/DashUI.cs), [PitLettering.cs](Assets/Scripts/PitLettering.cs) |
+| Music, effects and the 24-voice sampler | [DriveAudio.cs](Assets/Scripts/DriveAudio.cs), [SpuEffects.cs](Assets/Scripts/SpuEffects.cs), [bank builder](SourceArt/SpuBank.py) |
+| Wheel contact and infected gait | [WheelContact.cs](Assets/Scripts/WheelContact.cs), [InfectedGait.cs](Assets/Scripts/InfectedGait.cs) |
+| Original illustrations, models and lettering | [Art notes](SourceArt/PROMPTS.md), [vehicles and infected](SourceArt/ActorLivery.md), [roadside art](SourceArt/Roadside.md), [lettering](SourceArt/PitType.md) |
+| Original music and effects | [Audio credits](Assets/Resources/Sfx/CREDITS.md) |
+| Steam packaging and store art | [Steam guide](Steam/README.md) |

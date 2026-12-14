@@ -1,0 +1,9 @@
+Deadlane Aftershift 0.7.1
+Windows x64
+
+Garage.png, Driving.png, Pause.png, Workshop.png, Relic.png and Results.png were captured at 1280 x 720. Driving-4x3.png uses the 960 x 720 layout. The 4:3 objective panel moves below the timer when the two would overlap.
+
+Relay Plate contains 116 glyphs. The game atlas includes the complete printable ASCII range. All ten numerals have distinct shapes and advance seven native pixels. The game's display strings were checked against the atlas.
+
+The test player ran with its audio device disabled and reported zero audio sources. Two seeded gameplay runs produced the same 18 check results, including successful Port and Badlands extractions, tyre contact, ramp landings and relic stacking.
+

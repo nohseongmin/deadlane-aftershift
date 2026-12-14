@@ -1,0 +1,20 @@
+DEADLANE SILENT START
+DEADLANE SILENT SOURCES 0
+AFTERSHIFT HANDLING sedan=30.3 bike=34.9 van=24.3 slip=28.9 airYaw=19.2
+AFTERSHIFT JUMP desert peak=7.20 speed=55.1 airStep=1.35deg/10ms flatRubberGap=0.000m
+AFTERSHIFT WALL desert mesh=155.94 vehicle=155.00
+AFTERSHIFT JUMP city peak=6.63 speed=58.1 airStep=1.35deg/10ms flatRubberGap=0.000m
+AFTERSHIFT TIRE rolling Sedan gap=0.0000m
+AFTERSHIFT TIRE rolling Bike gap=0.0000m
+AFTERSHIFT TIRE rolling Van gap=0.0000m
+AFTERSHIFT TIRE incline dropY=3.72 snap=1.35deg/10ms touchGap=0.000m settledGap=0.000m
+AFTERSHIFT TIRE deck dropY=6.20 snap=0.00deg/10ms touchGap=0.000m settledGap=0.000m
+AFTERSHIFT WALL city mesh=155.94 vehicle=155.00
+AFTERSHIFT TIRE slope maxGap=0.000m
+AFTERSHIFT BRIDGE deck=6.20 underpass=0.000 x=0.16 z=36.00
+AFTERSHIFT RELICS 12 pulls, 4 unique
+AFTERSHIFT STRIKE speed=109.075 target=(-66.00, 0.00, -64.00) nearest=(6.00, 0.00, -64.00) clearance=(0.00, 0.00, 0.00)
+AFTERSHIFT BREAK station at 109 km/h, clearance and restart verified
+AFTERSHIFT RUN desert=False Win time=600.0 kills=1675 health=100.0 upgrades=39 draws=6 peak=28 jump=True rank=29 boss=0
+AFTERSHIFT RUN desert=True Win time=604.0 kills=1557 health=100.0 upgrades=37 draws=6 peak=25 jump=True rank=27 boss=0
+AFTERSHIFT CHECKS PASSED

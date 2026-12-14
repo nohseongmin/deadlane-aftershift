@@ -1,0 +1,12 @@
+Deadlane Aftershift 0.8.1 | Windows x64, Direct3D 11
+Packaged files match the Windows build. Retail player launched with sound disabled.
+Seed 917, 1280x720 widescreen and 960x720 classic. Settings opened from garage and pause.
+75%, 100%, 125% checked for saved preference, clamping, control input, HUD area and road visibility.
+Three workshop options selected and equipped individually. Both seeded courses completed twice with identical simulation checks.
+Independent visual review: compact gauges and speed scale legible at 75%; workshop and car visible together at 125% in 4:3.
+Before captures: ../../0.8.0/Playtest/Cockpit.png and ../../0.8.0/Playtest/Workshop.png.
+
+DEADLANE GUI SCALE PASS 75/100/125 changed gauge samples=3339/6037/9385 all three upgrades applied
+DEADLANE GUI SCALE PASS 75/100/125 changed gauge samples=3354/6037/9414 all three upgrades applied
+AFTERSHIFT RUN desert=False Win time=608.0 health=91.4 upgrades=32 draws=6 peak=31 jump=True rank=21 boss=0
+AFTERSHIFT RUN desert=True Win time=600.6 health=100.0 upgrades=19 draws=6 peak=55 jump=True rank=14 boss=0

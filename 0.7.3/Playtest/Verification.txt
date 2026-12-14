@@ -1,0 +1,9 @@
+DEADLANE Aftershift 0.7.3 — Small type
+Windows x64, Direct3D 11
+
+Small-type-comparison.png compares 0.7.2 on the left with 0.7.3 on the right. Both garage views show the selected Drive command. Both HUDs show the Badlands sedan at 032 km/h, 3 kills, 3 scrap, 92 hull and 65 nitro after the same 230 driving steps on seed 917. Both columns use the same crop and magnification.
+
+Nine screens were captured at 1280 x 720 and at 960 x 720, including vehicle selection, area selection and controls. The independent visual reviewer and QA reviewer checked the selected and unselected garage commands, the lowercase counters, the three-digit instrument spacing, and the distinction between 1 and 4. On the final 4:3 build the long equipment name and footer shortcuts fit their panels.
+
+The test player ran with the audio device disabled and logged zero audio sources. The deterministic driving regression passed twice with 18 matching records, including 10-minute extractions in both areas.
+

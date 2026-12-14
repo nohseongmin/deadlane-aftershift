@@ -1,0 +1,9 @@
+DEADLANE Aftershift 0.7.2
+Windows x64 / Direct3D 11
+
+The comparison image shows captures from versions 0.7.1 and 0.7.2. Both use Badlands, the sedan, seed 917, and 230 ten-millisecond driving steps at full throttle. The timer reads 09:58 and the speedometer reads 032 in both captures. The heading comes from the same workshop in each version.
+
+The graphics reviewer and the independent QA reviewer examined the actual 1280 x 720 and 960 x 720 captures. Both approved the separation of D1, 032, and km/h after the gauge bezel grew to 106 x 57 native pixels. The bottom of the relief now clears the bezel. Both font atlases contain 116 glyphs. The display font has ten distinct numerals with a 16-pixel advance.
+
+The test player had its audio device disabled, the listener muted and zero audio sources. Two seeded regression runs each passed Port and Badlands extraction, restart, tyre contact, ramp landings, relic stacking and the adjacent driving checks. The eighteen result records matched across both runs.
+

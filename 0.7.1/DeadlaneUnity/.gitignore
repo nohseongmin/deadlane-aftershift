@@ -1,0 +1,9 @@
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+/obj/
+/Steam/generated/
+*.csproj
+*.sln
+

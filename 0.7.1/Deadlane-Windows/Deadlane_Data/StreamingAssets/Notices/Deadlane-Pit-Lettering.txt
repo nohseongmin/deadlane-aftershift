@@ -1,0 +1,6 @@
+DEADLANE Aftershift | Relay Plate lettering
+
+The Relay Plate uppercase, lowercase, numerals, punctuation, directional
+symbols, title lettering and instrument markings were drawn for this game.
+The Unity source package includes the editable bitmap patterns and generator
+in SourceArt/PitType.py and the printable specimen in SourceArt/RelayPlate-Proof.pdf.
