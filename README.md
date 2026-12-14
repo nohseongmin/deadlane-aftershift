@@ -4,9 +4,11 @@ A low-poly vehicle survival game for Windows x64. In the desert, drive between c
 
 ## Play
 
-Open `Deadlane-Windows/Play-Silent.cmd` for silent play, or `Deadlane-Windows/Deadlane.exe` for normal audio. Keep the executable, `Deadlane_Data` and the DLLs together.
+[Download the Windows x64 demo](https://github.com/nohseongmin/deadlane-aftershift/releases/download/v0.8.4/DEADLANE-Aftershift-0.8.4-Win64.zip) · [Release checksums](https://github.com/nohseongmin/deadlane-aftershift/releases/tag/v0.8.4) · [Development archive](https://github.com/nohseongmin/deadlane-aftershift/tree/history)
 
-Deliver new versions as runnable folders. Create ZIP archives only when explicitly requested. The previously delivered full audio library contains 10,606 WAV files and 42 MP3 files.
+Extract the entire download. Open `Deadlane-Windows/Play-Silent.cmd` for silent play, or `Deadlane-Windows/Deadlane.exe` for normal audio. Keep the executable, `Deadlane_Data` and the DLLs together.
+
+![Driving through Badlands](screenshots/Badlands.png)
 
 The garage and pause menus both include **Settings**. The default GUI size is 85%. Set **GUI size** from 75% to 125% in 5% steps. The cockpit preview updates immediately and the game remembers the setting.
 
@@ -37,7 +39,7 @@ Cacti, rocks, exchange machines, buildings, bridges, ramps and city barriers can
 
 ## Open and build the Unity project
 
-1. Add the `DeadlaneUnity` project folder to Unity Hub. Use Unity **6000.3.28f1** and Windows Standalone x86_64. [Editor version](ProjectSettings/ProjectVersion.txt)
+1. Add the cloned repository root to Unity Hub. Use Unity **6000.3.28f1** and Windows Standalone x86_64. [Editor version](ProjectSettings/ProjectVersion.txt)
 2. Open `Assets/Scenes/Aftershift.unity` and press Play to enter the garage.
 3. Choose **Deadlane → Build Windows player**. The default output is `Deadlane-07-Windows` beside the project. Set `DEADLANE_PLAYER_DIR` before starting Unity to use another directory. [Build script](Assets/Editor/ReleaseBuild.cs)
 
